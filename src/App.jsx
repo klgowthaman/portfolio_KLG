@@ -9,6 +9,7 @@ import Certifications from './components/Certifications';
 import Achievements from './components/Achievements';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
+import SpriteCompanion from './components/SpriteCompanion';
 
 export default function App() {
   return (
@@ -24,6 +25,7 @@ export default function App() {
       <Achievements />
       <Contact />
       <Footer />
+      <SpriteCompanion />
     </>
   );
 }

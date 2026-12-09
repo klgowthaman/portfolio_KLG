@@ -114,7 +114,6 @@ export default function Projects() {
           <div className="project-detail-card">
             {/* Visual Showcase Panel */}
             <div className="project-detail-visual" key={`visual-${activeIndex}`}>
-              <div className="visual-grid-overlay"></div>
               <div className="visual-glow"></div>
               <div className="visual-x-mark"></div>
               <span className="visual-icon">{activeProject.icon}</span>

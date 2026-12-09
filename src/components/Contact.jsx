@@ -69,12 +69,12 @@ export default function Contact() {
               </button>
               
               {status.submitted && (
-                <p className="form-feedback success" style={{ color: '#4caf50', fontSize: '0.9rem', fontWeight: '500' }}>
+                <p className="form-feedback success" style={{ color: '#2e7d32', fontSize: '0.9rem', fontWeight: '500' }}>
                   Thank you! Your message has been sent successfully.
                 </p>
               )}
               {status.error && (
-                <p className="form-feedback error" style={{ color: '#f44336', fontSize: '0.9rem', fontWeight: '500' }}>
+                <p className="form-feedback error" style={{ color: '#b71c1c', fontSize: '0.9rem', fontWeight: '500' }}>
                   {status.error}
                 </p>
               )}
