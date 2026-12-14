@@ -1,0 +1,215 @@
+{
+  "color": {
+    "bg-canvas": {
+      "value": "#dadada",
+      "comment": "Page background — the base layer every other surface floats on"
+    },
+    "text-primary": {
+      "value": "#323232",
+      "comment": "Primary copy, headings, high-emphasis UI labels — 9.2:1 against canvas"
+    },
+    "text-secondary": {
+      "value": "#0e0c0d",
+      "comment": "Supporting copy and descriptions — 13.9:1 against canvas"
+    },
+    "text-muted": {
+      "value": "#08080a",
+      "comment": "Captions, placeholders, low-emphasis meta — 14.3:1 against canvas"
+    },
+    "text-inverse": {
+      "value": "#fbfbfb",
+      "comment": "Copy on dark / inverse bands (footer, dark hero) — not for use on the canvas"
+    },
+    "accent": {
+      "value": "#ff7db3",
+      "comment": "Primary interactive color — buttons, links, key fills carry the brand energy"
+    },
+    "bg-surface": {
+      "value": "#000000",
+      "comment": "Elevated container fill — cards, nav bars, panels sitting on the canvas"
+    },
+    "gray-mid": {
+      "value": "#bdbdbd",
+      "comment": "Supporting text or icon color"
+    },
+    "gray-dark": {
+      "value": "#4f4944",
+      "comment": "Supporting surface / fill color"
+    },
+    "gray-light": {
+      "value": "#f2f2f2",
+      "comment": "Supporting text or icon color"
+    },
+    "red-mid": {
+      "value": "#ff5490",
+      "comment": "Supporting surface / fill color"
+    },
+    "gray-deep": {
+      "value": "#0e0c0d0f",
+      "comment": "Supporting surface / fill color"
+    }
+  },
+  "font": {
+    "family": {
+      "display": {
+        "value": "\"Inter Tight\", Arial, Helvetica, sans-serif"
+      },
+      "body": {
+        "value": "\"Inter Tight\", Arial, Helvetica, sans-serif"
+      }
+    },
+    "size": {
+      "display": {
+        "value": "93px"
+      },
+      "heading-xl": {
+        "value": "67px"
+      },
+      "heading-lg": {
+        "value": "65px"
+      },
+      "heading": {
+        "value": "54px"
+      },
+      "heading-sm": {
+        "value": "30px"
+      },
+      "subheading": {
+        "value": "16px"
+      },
+      "body": {
+        "value": "14px"
+      }
+    },
+    "weight": {
+      "display": {
+        "value": 800
+      },
+      "heading-xl": {
+        "value": 500
+      },
+      "heading-lg": {
+        "value": 500
+      },
+      "heading": {
+        "value": 700
+      },
+      "heading-sm": {
+        "value": 700
+      },
+      "subheading": {
+        "value": 800
+      },
+      "body": {
+        "value": 800
+      }
+    },
+    "lineHeight": {
+      "display": {
+        "value": 0.9
+      },
+      "heading-xl": {
+        "value": 1.05
+      },
+      "heading-lg": {
+        "value": 1.02
+      },
+      "heading": {
+        "value": 0.92
+      },
+      "heading-sm": {
+        "value": 1.12
+      },
+      "subheading": {
+        "value": 1.07
+      },
+      "body": {
+        "value": 1.03
+      }
+    }
+  },
+  "radius": {
+    "sm": {
+      "value": "12.8819px"
+    },
+    "md": {
+      "value": "16.5625px"
+    },
+    "lg": {
+      "value": "24px"
+    },
+    "xl": {
+      "value": "25.7639px"
+    },
+    "full": {
+      "value": "9999px"
+    }
+  },
+  "spacing": {
+    "card": {
+      "value": "75px"
+    },
+    "container": {
+      "value": "1320px"
+    }
+  },
+  "shadow": {
+    "sm": {
+      "value": "rgba(14, 12, 13, 0.3) 0px 32px 80px 0px"
+    },
+    "md": {
+      "value": "rgba(14, 12, 13, 0.12) 0px 29.4444px 73.6111px 0px, rgba(255, 255, 255, 0.45) 0px 0.920139px 0px 0px inset"
+    }
+  },
+  "duration": {
+    "instant": {
+      "value": "45ms"
+    },
+    "fast": {
+      "value": "180ms"
+    },
+    "base": {
+      "value": "260ms"
+    },
+    "moderate": {
+      "value": "540ms"
+    },
+    "slow": {
+      "value": "980ms"
+    }
+  },
+  "easing": {
+    "custom-1": {
+      "value": "linear"
+    },
+    "custom-2": {
+      "value": "ease"
+    },
+    "custom-3": {
+      "value": "cubic-bezier(0.16, 1.00, 0.30, 1.00)"
+    },
+    "custom-4": {
+      "value": "cubic-bezier(0.22, 1.00, 0.36, 1.00)"
+    }
+  },
+  "breakpoint": {
+    "sm": {
+      "value": "480px"
+    },
+    "md": {
+      "value": "640px"
+    },
+    "lg": {
+      "value": "901px"
+    },
+    "xl": {
+      "value": "960px"
+    },
+    "2xl": {
+      "value": "1024px"
+    },
+    "3xl": {
+      "value": "1200px"
+    }
+  }
+}

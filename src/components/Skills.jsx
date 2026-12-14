@@ -12,7 +12,7 @@ export default function Skills() {
   const { ref, inView } = useInView({ threshold: 0.15, triggerOnce: true });
 
   return (
-    <section className="section" id="skills" style={{ background: 'var(--bg-secondary)' }}>
+    <section className="section" id="skills">
       <div className="container" ref={ref}>
         <div className={`section-header fade-up${inView ? ' visible' : ''}`}>
           <span className="section-label">Skills</span>

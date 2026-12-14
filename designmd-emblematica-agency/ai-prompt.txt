@@ -1,0 +1,17 @@
+Rebuild the emblematica.agency landing page using this extracted design spec. Follow it exactly.
+
+COLOR TOKENS: Canvas #dadada · Primary Text #323232 · Secondary Text #0e0c0d · Muted Text #08080a · Inverse Text #fbfbfb · Brand Accent #ff7db3 · Surface #000000 · Gray Mid #bdbdbd · Gray Dark #4f4944 · Gray Light #f2f2f2 · Red Mid #ff5490 · Gray Near-black #0e0c0d0f
+TYPE: Inter Tight for displayInter Tight for body. Scale: display 93px/0.9 w800, heading-xl 67px/1.05 w500, heading-lg 65px/1.02 w500, heading 54px/0.92 w700, heading-sm 30px/1.12 w700, subheading 16px/1.07 w800, body 14px/1.03 w800
+LAYOUT: max-width 1320px, section gap ?px, card padding 75px, base unit mixedpx.
+NAV: logo, 7 links, CTA "Menú", sticky.
+PRIMARY BUTTON: #00000000 bg, #323232 text, radius 0px, padding 0px 7px, Inter Tight 500 66px.
+CARD: #4f4944 bg, radius 12.8819px, padding 0px 0px, shadow none.
+MOTION: instant 45ms, fast 180ms, base 260ms, moderate 540ms, slow 980ms with linear
+ANIMATIONS: opacity (state change, 260ms) · opacity (scroll, 180ms) · transform (scroll, 980ms)
+RESPONSIVE: desktop-first — <sm: padding-top 75px | <lg: 1 col; column-gap 4px; font-size 13px | lg: display block | <lg: max-width 640px; space -100%
+SCROLL REVEALS: fade x4, scale x1. Wire with IntersectionObserver, animate on first intersection only.
+FONT STACKS: body `"Inter Tight", Arial, Helvetica, sans-serif`.
+NAV COPY: "Envía un brief"
+VOICE: sentence-case headings, ~22 words each.
+
+Rules: use only these colors; respect the section order and band heights; copy the CTA labels and headlines verbatim; keep radii consistent with the extracted tiers; reproduce the hover/focus deltas exactly; do not invent breakpoints beyond the ones listed.

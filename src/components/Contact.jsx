@@ -36,19 +36,10 @@ export default function Contact() {
     <section className="section" id="contact">
       <div className="container" ref={ref}>
         <div className={`section-header fade-up${inView ? ' visible' : ''}`}>
-          <span className="section-label">Contact</span>
           <h2 className="section-title">Get In Touch</h2>
         </div>
         <div className="contact-wrapper">
-          <p className={`contact-text fade-up stagger-1${inView ? ' visible' : ''}`}>
-            I'm always open to discussing new opportunities, collaborations, or just a friendly chat about tech.
-          </p>
-          <div className={`contact-links fade-up stagger-2${inView ? ' visible' : ''}`}>
-            <a href="mailto:klgowthaman86@gmail.com" className="contact-link-item"><FiMail /> klgowthaman86@gmail.com</a>
-            <a href="https://github.com/klgowthaman" className="contact-link-item" target="_blank" rel="noreferrer"><FiGithub /> GitHub</a>
-            <a href="https://linkedin.com/in/gowthaman-kl" className="contact-link-item" target="_blank" rel="noreferrer"><FiLinkedin /> LinkedIn</a>
-          </div>
-          <form className={`contact-form fade-up stagger-3${inView ? ' visible' : ''}`} onSubmit={handleSubmit}>
+          <form className={`contact-form fade-up stagger-1${inView ? ' visible' : ''}`} onSubmit={handleSubmit}>
             <div className="form-row">
               <div className="form-group">
                 <label htmlFor="name">Name</label>
@@ -80,6 +71,11 @@ export default function Contact() {
               )}
             </div>
           </form>
+          <div className={`contact-links fade-up stagger-2${inView ? ' visible' : ''}`}>
+            <a href="mailto:klgowthaman86@gmail.com" className="contact-link-item"><FiMail /> klgowthaman86@gmail.com</a>
+            <a href="https://github.com/klgowthaman" className="contact-link-item" target="_blank" rel="noreferrer"><FiGithub /> GitHub</a>
+            <a href="https://linkedin.com/in/gowthaman-kl" className="contact-link-item" target="_blank" rel="noreferrer"><FiLinkedin /> LinkedIn</a>
+          </div>
         </div>
       </div>
     </section>

@@ -4,7 +4,7 @@ export default function About() {
   const { ref, inView } = useInView({ threshold: 0.2, triggerOnce: true });
 
   return (
-    <section className="section" id="about">
+    <section className="section" id="about" style={{ background: 'var(--bg-secondary)' }}>
       <div className="container" ref={ref}>
         <div className={`section-header fade-up${inView ? ' visible' : ''}`}>
           <span className="section-label">About Me</span>

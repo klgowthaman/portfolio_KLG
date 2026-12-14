@@ -114,7 +114,7 @@ export default function Certifications() {
   };
 
   return (
-    <section className="section" id="certifications">
+    <section className="section" id="certifications" style={{ background: 'var(--bg-secondary)' }}>
       <div ref={ref}>
         <div className="container">
           <div className={`section-header fade-up${inView ? ' visible' : ''}`}>

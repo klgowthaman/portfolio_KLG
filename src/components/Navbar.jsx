@@ -6,10 +6,9 @@ const navItems = [
   { label: 'Certifications', href: '#certifications' },
   { label: 'Projects', href: '#projects' },
   { label: 'Experience', href: '#experience' },
-  { label: 'Contact', href: '#contact' },
 ];
 
-export default function Navbar() {
+export default function Navbar({ onOpenContact }) {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const [activeSection, setActiveSection] = useState('');
@@ -18,7 +17,6 @@ export default function Navbar() {
     const handleScroll = () => {
       setScrolled(window.scrollY > 40);
 
-      // Determine active section based on standard viewport boundary intersection
       let current = '';
 
       for (const item of navItems) {
@@ -26,7 +24,6 @@ export default function Navbar() {
         const el = document.getElementById(id);
         if (el) {
           const rect = el.getBoundingClientRect();
-          // Active if the element currently spans across our reading line (200px from viewport top)
           if (rect.top <= 200 && rect.bottom >= 200) {
             current = id;
             break;
@@ -37,9 +34,8 @@ export default function Navbar() {
     };
 
     window.addEventListener('scroll', handleScroll, { passive: true });
-    // Trigger scroll check on mount to set initial active section
     handleScroll();
-    
+
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
@@ -50,8 +46,12 @@ export default function Navbar() {
   return (
     <nav className={`navbar${scrolled ? ' scrolled' : ''}`} id="navbar">
       <div className="container">
-        <a href="#" className="nav-logo">
-          GK<span>.</span>
+        <a href="#" className="nav-logo" aria-label="Gowthaman KL Home">
+          <img
+            src="/images/gk-icon.png"
+            alt="Gowthaman KL"
+            className="nav-logo-img"
+          />
         </a>
 
         <div className={`nav-links${menuOpen ? ' open' : ''}`}>
@@ -65,9 +65,20 @@ export default function Navbar() {
               {item.label}
             </a>
           ))}
+          <button
+            type="button"
+            className="nav-contact-btn"
+            onClick={() => {
+              handleNav();
+              onOpenContact?.();
+            }}
+          >
+            Contact
+          </button>
         </div>
 
         <button
+          type="button"
           className={`nav-toggle${menuOpen ? ' open' : ''}`}
           onClick={() => setMenuOpen(!menuOpen)}
           aria-label="Toggle navigation"
